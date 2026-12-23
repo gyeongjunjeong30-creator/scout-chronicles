@@ -1,0 +1,10 @@
+웹 호스팅 안내 (Scout Chronicles v20)
+======================================
+- 이 폴더 전체를 Netlify / GitHub Pages / Vercel 등 정적 호스팅에 올리면 됩니다.
+- 스레드 비활성(GODOT_THREADS_ENABLED=false) + ensureCrossOriginIsolationHeaders=false라
+  COOP/COEP 헤더 없이 일반 정적 호스팅에서 바로 동작합니다.
+- gzip/brotli 압축이 켜진 호스팅을 쓰세요. index.wasm 42MB -> gzip 약 9.5MB로 줄어
+  첫 로딩이 크게 빨라집니다. (index.pck는 이미 압축된 PNG 위주라 gzip 이득이 작습니다)
+- _headers 파일은 Netlify용 캐시/타입 설정입니다. 다른 호스팅은 무시해도 됩니다.
+- PWA(standalone/가로)라 폰에서 "홈 화면에 추가"하면 앱처럼 실행됩니다.
+- 최초 로딩 30초~1분 안내가 로딩 화면에 표시됩니다.
